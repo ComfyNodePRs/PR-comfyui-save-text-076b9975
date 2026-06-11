@@ -71,7 +71,7 @@ Clone or copy this folder into your ComfyUI `custom_nodes` directory:
 
 ```bash
 cd ComfyUI/custom_nodes
-git clone <this-repo-url> comfyui-save-text
+git clone https://github.com/elowbe/comfyui-save-text.git
 ```
 
 If you already have the folder locally, it should be located at:
