@@ -66,8 +66,9 @@ ComfyUI/output/logs/my_result_00001_.txt
 ```
 
 ## Installation
+1. Install with ComfyUI Manager, serach comfyui-save-text by elowbe
 
-Clone or copy this folder into your ComfyUI `custom_nodes` directory:
+2. Clone or copy this folder into your ComfyUI `custom_nodes` directory:
 
 ```bash
 cd ComfyUI/custom_nodes
